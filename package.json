@@ -1,0 +1,12 @@
+{
+  "name": "ts-funeral-services-review",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TS Funeral Services private review website for GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check:js": "node --check src/assets/js/site.js && node --check scripts/build.mjs",
+    "test": "python tests/qa.py"
+  }
+}
